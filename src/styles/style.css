@@ -46,6 +46,18 @@ header {
 .container-btn-header .btn-signup a {
   color: var(--color-neutral-White);
 }
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+.menu-toggle span {
+  width: 30px;
+  height: 5px;
+  background-color: var(--color-neutral-black);
+  border-radius: 2px;
+}
 
 /* ----------------FIM HEADER----------- */
 
@@ -232,131 +244,132 @@ main {
 /* --------------   --FIM footer-design----------- */
 /* --------------   -- customers----------- */
 .customer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 78px;
-    padding: 32px;
-    background-color: var(--color-neutral-Silver);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 78px;
+  padding: 32px;
+  background-color: var(--color-neutral-Silver);
 }
 .customer-content {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    width: 748px;
-    line-height: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 748px;
+  line-height: 24px;
 }
 .customer-signature {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
-.customer-signature h2{
-    color: var(--color-primary);
-    font-size: var(--font-headline-4-size);
+.customer-signature h2 {
+  color: var(--color-primary);
+  font-size: var(--font-headline-4-size);
 }
 .customer-signature p {
-    color: var( --color-neutral-L_Grey);
+  color: var(--color-neutral-L_Grey);
 }
 .customer-container {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-top: 16px;
 }
-.customer-itens img{
-    width: 48px;
-
+.customer-itens img {
+  width: 48px;
 }
 
 .customer-itens {
-    display: flex;
-    gap: 41px;
+  display: flex;
+  gap: 41px;
 }
 
 /* --------------   --FIM customers----------- */
 
 /* --------------   -- Marketing----------- */
 .caring-marketing {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    margin: 48px auto 0;
-    width: 628px;
-    gap: 8px;   
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 48px auto 0;
+  width: 628px;
+  gap: 8px;
 }
 /* .caring-marketing p {
     width: 628px;
     margin: 0 auto;
 } */
 .caring-marketing-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
 
 .caring-marketing-cards-container {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
 }
 
 .caring-marketing-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 368px;
-    margin-top: 8px;
-    position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 368px;
+  margin-top: 8px;
+  position: relative;
 }
 .caring-card-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    background-color: var(--color-neutral-Silver);
-    padding: 16px;
-    border-radius: 8px;
-    box-shadow: 0px 8px 16px rgba(171, 190, 209, 0.4);
-    width: 317px;
-    position: absolute;
-    top: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--color-neutral-Silver);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0px 8px 16px rgba(171, 190, 209, 0.4);
+  width: 317px;
+  height: 170px;
+  position: absolute;
+  top: 190px;
+}
+.caring-card-content p {
+  width: 300px;
 }
 .caring-card-content h3 {
-    font-size: var(--font-headline-4-size);
-    color: var(--color-neutral-Grey);
-    width: 285px;
-    font-weight: var(--font-headline-4-weight);
+  font-size: var(--font-headline-4-size);
+  color: var(--color-neutral-Grey);
+  width: 285px;
+  font-weight: var(--font-headline-4-weight);
 }
-
 
 /* --------------   --FIM Marketing----------- */
 /* --------------   -- pellentesque----------- */
-.pellentesque{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 32px;
-    padding: 32px 0px;
-    margin-top: 94.6px;    
-    background-color: var(--color-neutral-silver);    
+.pellentesque {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 0px;
+  margin-top: 94.6px;
+  background-color: var(--color-neutral-silver);
 }
 
-.pellentesque h2{
-    font-size: var(--font-headline-1-size);
-    width: 722px;
-    text-align: center;
+.pellentesque h2 {
+  font-size: var(--font-headline-1-size);
+  width: 722px;
+  text-align: center;
 }
 
-.pellentesque a{
-    display: flex;   
-    align-self: center; 
-    gap: 8px;
-    text-decoration: none;
-    font-size: 16px;
+.pellentesque a {
+  display: flex;
+  align-self: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 16px;
 }
 
 /* --------------   --FIM pellentesque----------- */
@@ -373,10 +386,10 @@ footer {
   flex-direction: column;
   gap: 40px;
 }
-.copyright-reserved p{
-  color: var(--color-neutral-Silver)
+.copyright-reserved p {
+  color: var(--color-neutral-Silver);
 }
-.copyright-reserved> p:nth-of-type(1) {
+.copyright-reserved > p:nth-of-type(1) {
   margin-bottom: 8px;
 }
 .footer-socials {
@@ -387,17 +400,16 @@ footer {
   display: flex;
   align-items: center;
   justify-self: center;
-  background-color: rgba(255, 255, 255,0.1);
+  background-color: rgba(255, 255, 255, 0.1);
   padding: 7.47px;
   border-radius: 100%;
   transition: 0.3s;
-
 }
 .social-icon:hover {
   background-color: var(--color-primary);
   transform: translateY(-5px);
 }
-.social-icon a{
+.social-icon a {
   display: flex;
 }
 .footer-navigation {
@@ -410,7 +422,7 @@ footer {
   gap: 24px;
 }
 
-.footer-container h2{
+.footer-container h2 {
   color: var(--color-neutral-White);
   font-size: var(--font-headline-4-size);
 }
@@ -423,7 +435,6 @@ footer {
 .footer-item {
   color: var(--color-neutral-Silver);
   font-size: var(--font-body-3-size);
-
 }
 .footer-links li {
   transition: 0.3s;
@@ -438,31 +449,242 @@ footer {
   display: flex;
   align-items: center;
 }
-.footer-container form input{
+.footer-container form input {
   padding: 10px 12px;
-  background-color: rgba(255, 255, 255,0.2);
-  color: #D9DBE1;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #d9dbe1;
   border-radius: 8px 0px 0px 8px;
   outline: none;
-
 }
 .footer-container form input::placeholder {
-  color: #D9DBE1;
+  color: #d9dbe1;
 }
 .footer-container form button {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 9px;
-  background-color: rgba(255, 255, 255,0.2);
+  background-color: rgba(255, 255, 255, 0.2);
   border-radius: 0px 8px 8px 0px;
   cursor: pointer;
-  
 }
-.footer-container form button:hover{
+.footer-container form button:hover {
   background-color: var(--color-primary);
 }
 
-
 /* --------------   --FIM Footer----------- */
 
+@media (max-width: 884px) {
+  /* header */
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-header,
+  .container-btn-header {
+    display: none;
+  }
+
+  /* fim header */
+
+  /* main */
+
+  main {
+    gap: 50px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+  .content-hero {
+    width: 390px;
+  }
+  /* fim main */
+
+  /* cards container */
+
+  .cards-container {
+    gap: 15px;
+    scale: 0.9;
+  }
+  /* fim cards container */
+
+  /* pixelgrade */
+  .pixelgrade {
+    gap: 10px;
+  }
+  .content-pixelgrade {
+    width: 500px;
+  }
+  /* fim pixelgrade */
+
+  /* help local */
+  .helping-local {
+    gap: 60px;
+  }
+  .helping-local-statistic {
+    gap: 20px;
+  }
+  /* fim help local */
+
+  /*  how design */
+  .footer-design {
+    gap: 10px;
+  }
+  .content-footer-design h2,
+  .content-footer-design p {
+    width: 500px;
+  }
+
+  /* fim how design */
+
+  /* tesla/custumer */
+  .customer {
+    gap: 10px;
+  }
+
+  .customer-content {
+    width: 500px;
+  }
+
+  .customer-container {
+    flex-direction: column;
+  }
+  /* fim tesla/custumer */
+  /* caring marketing */
+  .caring-marketing-cards-container {
+    scale: 0.8;
+  }
+  /* fim caring marketing */
+  /*  footer */
+  footer {
+    gap: 90px;
+  }
+  /* fim footer */
+}
+
+/* responsividade mobile */
+@media (max-width: 480px) {
+  /* main */
+  main {
+    flex-direction: column;
+  }
+  main img {
+    width: 300px;
+  }
+  .content-hero {
+    width: 300px;
+  }
+  /*fim main */
+
+  .our-clients p {
+    width: 300px;
+    margin: 0 auto;
+
+    /*  */
+  }
+  .content-manage-system h2 {
+    width: 300px;
+    margin: 0 auto;
+  }
+
+  .cards-container {
+    flex-direction: column;
+  }
+
+  /*  */
+
+  .pixelgrade {
+    flex-direction: column;
+    align-items: center;
+  }
+  .content-pixelgrade {
+    width: 300px;
+    margin: 0 auto;
+  }
+  .content-pixelgrade h2 {
+    width: 340px;
+  }
+  /*  */
+  .helping-local {
+    flex-direction: column;
+  }
+  .helping-local h2, .helping-local p{
+    scale: 0.8;
+
+  }
+  
+  .helping-local-item {
+    display: flex;
+    justify-items: center;
+  }
+  /*  */
+  .footer-design {
+    margin: 0 auto;
+    align-items: center;
+    flex-direction: column;
+  }
+  .content-footer-design {
+    width: 300px;
+  }
+  .content-footer-design h2 , .content-footer-design p {
+   width: 300px;
+  }
+  
+  /*  */
+  
+  .customer {
+    flex-direction: column;
+    margin: 0 auto;
+  }
+  .customer-content {
+    width: 320px;
+    height: 600px;
+  }
+/*  */
+.caring-marketing {
+  width: 400px;
+
+}
+.caring-marketing p {
+  width: 350px;
+
+}
+
+.caring-marketing-cards-container {
+  flex-direction: column;
+  width: 200px;
+  gap: 80px;
+  align-items: center;
+}
+/*  */
+.pellentesque h2 {
+  /* width: 400px; */
+  scale: 0.6;
+  padding: 0 auto;
+  
+}
+.pellentesque {
+  margin-top: 10px;
+}
+/*  */
+
+footer {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 40px;
+
+}
+.footer-navigation {
+  /* scale: 0.9; */
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+}
+.copyright-container {
+  width: 200px;
+}
+
+}
